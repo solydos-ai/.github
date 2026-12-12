@@ -48,7 +48,6 @@ flowchart LR
 - **Official Meta API, nothing in between.** Soly connects straight to the WhatsApp Cloud API. No unofficial workarounds that get numbers banned, and no extra platform between us and Meta.
 - **The owner's WhatsApp is for alerts only.** In this version, Soly never messages a customer because of an instruction typed in the owner's chat. A misread instruction could send the wrong thing to a real customer, so owners reply from the dashboard.
 - **Done for you, not self-serve.** We configure each agent, test it with the business's real customer questions before it goes live, and keep adjusting it with the owner's feedback. Quality comes from that loop, not from a settings page.
-- **One price, Meta fees included.** Meta's messaging fees are part of the monthly plan, so each business gets one predictable bill.
 - **A graph, not a free-running loop.** The agent is a LangGraph graph with saved state. Each step is explicit, a conversation can pause while a person takes over and resume later, and every decision can be traced.
 
 ## Stack
